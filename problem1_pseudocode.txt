@@ -1,6 +1,28 @@
+ACTIVITY 1
+
 START
 INPUT num1
 INPUT num2
 PROCESS sum= num1 + num2
 DISPLAY sum
+END
+
+ACTIVITY 2
+
+START
+INPUT number
+IF number >= 0 THEN
+DISPLAY "Positive"
+ELSE
+DISPLAY "Negative"
+END IF
+END
+
+ACTIVITY 3
+
+START
+INPUT length
+INPUT width
+PROCESS area = length * width
+DISPLAY area
 END
